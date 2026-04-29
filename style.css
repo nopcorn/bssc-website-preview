@@ -1,0 +1,17 @@
+/*
+Theme Name: BSSC Crypto Theme
+Theme URI: https://www.blockchainssc.org/
+Author: Blockchain Security Standards Council
+Author URI: https://www.blockchainssc.org/
+Description: A modern, crypto-native WordPress theme for the Blockchain Security Standards Council. Features a dark navy design with glassmorphism elements, teal accents, and a professional security-focused aesthetic.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: bssc
+Tags: dark, one-column, custom-menu, featured-images, custom-logo, block-styles
+*/
+
+/* This file is intentionally minimal — main styles are in assets/css/theme.css */
